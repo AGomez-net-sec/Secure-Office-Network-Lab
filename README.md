@@ -51,7 +51,7 @@ At first, none of my PCs could reach their gateways. I had set the trunk on Gi0/
 
 - Block Guest from reaching Staff as well.
 - Secure device access with an enable secret and SSH.
-- Monitor this network with a SIEM in a separate lab.
+- Monitor this network with a SIEM in another lab.
 
 ## Files
 
